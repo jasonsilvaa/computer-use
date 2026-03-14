@@ -72,6 +72,22 @@ computer-use/
 - [Google Gemini API](https://ai.google.dev/gemini-api/docs) (modelo `gemini-2.5-computer-use-preview-10-2025`)
 - [Playwright](https://playwright.dev/python/) – automação do Chromium
 
+## Publicar no GitHub
+
+1. Acesse [github.com](https://github.com) e faça login.
+2. Clique em **+** → **New repository**.
+3. Nome sugerido: `computer-use` (ou outro). Deixe **Public**, não marque "Add a README" (já existe).
+4. Crie o repositório e rode no terminal (substitua `SEU_USUARIO` pelo seu usuário do GitHub):
+
+```bash
+cd /Users/jasonsilva/Documents/computer-use
+git remote add origin https://github.com/SEU_USUARIO/computer-use.git
+git branch -M main
+git push -u origin main
+```
+
+Se usar SSH: `git remote add origin git@github.com:SEU_USUARIO/computer-use.git`
+
 ## Licença
 
 MIT
